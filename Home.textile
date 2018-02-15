@@ -1,0 +1,8 @@
+# MODELLAZIONE BIDET-CERAMICHE FLAMIA 
+Per modellare il bidet sono partito da un cilindro di otto vertici per ricreare la figura grazie all'aiuto delle foto inserite. Ho modellato la figura attraverso i comandi di SCALA e MUOVI inserendo dei loop dove servivano
+
+!https://github.com/giuseppeelia/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(4).png!
+
+Dopodichè ho creato lo scarico lavorando sul bordo del buco da dove va via l acqua, e ho utilizzato i comandi muovi + Shift per creare delle nuove facce che seguisserro l andamento del tubo.
+
+!https://github.com/giuseppeelia/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(5).png!
